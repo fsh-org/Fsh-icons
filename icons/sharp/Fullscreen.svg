@@ -1,0 +1,6 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M160 0H256V96H208V48H160V0Z" fill="white"/>
+<path d="M0 0H96V48H48V96H0V0Z" fill="white"/>
+<path d="M208 208V160H256V256H160V208H208Z" fill="white"/>
+<path d="M0 160H48V208H96V256H0V160Z" fill="white"/>
+</svg>
