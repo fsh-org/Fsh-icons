@@ -1,0 +1,16 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M215 215H40V40H215V215ZM65 65V190H190V65H65Z" fill="white"/>
+<rect x="88" y="88" width="80" height="80" fill="white"/>
+<rect x="118" width="20" height="60" fill="white"/>
+<rect x="153" width="20" height="60" fill="white"/>
+<rect x="83" width="20" height="60" fill="white"/>
+<rect x="118" y="196" width="20" height="60" fill="white"/>
+<rect x="153" y="196" width="20" height="60" fill="white"/>
+<rect x="83" y="196" width="20" height="60" fill="white"/>
+<rect x="196" y="83" width="60" height="20" fill="white"/>
+<rect x="196" y="118" width="60" height="20" fill="white"/>
+<rect y="118" width="60" height="20" fill="white"/>
+<rect y="83" width="60" height="20" fill="white"/>
+<rect x="196" y="153" width="60" height="20" fill="white"/>
+<rect y="153" width="60" height="20" fill="white"/>
+</svg>
